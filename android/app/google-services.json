@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "406021725237",
+    "project_id": "flash-chat-d5402",
+    "storage_bucket": "flash-chat-d5402.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:406021725237:android:7b65d09476c3ea8cea257c",
+        "android_client_info": {
+          "package_name": "com.garycoppard.flash_chat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBfKkg_DSflYXiX1MDWzEDgBmiXK9hycVs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
